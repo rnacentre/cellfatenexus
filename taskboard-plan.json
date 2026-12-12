@@ -1,0 +1,223 @@
+{
+  "execution": "local",
+  "discovery": {
+    "readiness": "GET http://127.0.0.1:4181/readyz returned 200",
+    "submission": "POST /api/v1/tasks found in installed ChichauOS Dashboard source",
+    "submitted": false
+  },
+  "tasks": [
+    {
+      "id": "T00",
+      "priority": "P0",
+      "title": "Audit assets",
+      "dependencies": [],
+      "inputs": "Working scope and brief",
+      "outputs": "Audit and gaps",
+      "acceptance": "Source paths, evidence and limits recorded",
+      "ownerRole": "Evidence auditor",
+      "localState": "partial",
+      "blocker": "Original report, receipt and closing deck absent",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T01",
+      "priority": "P0",
+      "title": "Registry and scientific framing",
+      "dependencies": [
+        "T00"
+      ],
+      "inputs": "Brief and public metadata",
+      "outputs": "Seven entity schemas and validated registry",
+      "acceptance": "Unique IDs, typed relationships, sourced metrics",
+      "ownerRole": "Research engineer",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T02",
+      "priority": "P0",
+      "title": "Overview and visual system",
+      "dependencies": [
+        "T01"
+      ],
+      "inputs": "Design brief and registry",
+      "outputs": "Bilingual landscape and screenshots",
+      "acceptance": "Runs at all requested desktop widths and mobile",
+      "ownerRole": "UI engineer",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T03",
+      "priority": "P0",
+      "title": "Data and publications",
+      "dependencies": [
+        "T01"
+      ],
+      "inputs": "Verified titles, DOI, scope",
+      "outputs": "Collections, filters, details",
+      "acceptance": "Eight publications and linked datasets",
+      "ownerRole": "Research engineer",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T04",
+      "priority": "P0",
+      "title": "Engines and software",
+      "dependencies": [
+        "T01"
+      ],
+      "inputs": "Method mapping and GitHub checks",
+      "outputs": "Seven method records and verified software entries",
+      "acceptance": "Verified code links where evidence exists",
+      "ownerRole": "Research engineer",
+      "localState": "partial",
+      "blocker": "Five code locations need primary-source verification",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T05",
+      "priority": "P0",
+      "title": "External visualization adapter",
+      "dependencies": [
+        "T00"
+      ],
+      "inputs": "Known visualization homepage",
+      "outputs": "Verified URL, service status and fallback",
+      "acceptance": "External link with local failure path",
+      "ownerRole": "Integration engineer",
+      "localState": "partial",
+      "blocker": "Existing server returns HTTP 502",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T06",
+      "priority": "P1",
+      "title": "Released scene data",
+      "dependencies": [
+        "T00",
+        "T01"
+      ],
+      "inputs": "Approved slices",
+      "outputs": "Checksummed exports",
+      "acceptance": "Provenance and reuse rights per slice",
+      "ownerRole": "Data engineer",
+      "localState": "blocked",
+      "blocker": "Approved real scene slices missing",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T07",
+      "priority": "P1",
+      "title": "Scene interactions",
+      "dependencies": [
+        "T01",
+        "T06"
+      ],
+      "inputs": "Registry and scene exports",
+      "outputs": "Local interactions and future data adapters",
+      "acceptance": "Controls work and evidence labels match",
+      "ownerRole": "Visualization engineer",
+      "localState": "partial",
+      "blocker": "Measured scenes require released inputs",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T08",
+      "priority": "P0",
+      "title": "Deliverables",
+      "dependencies": [
+        "T01"
+      ],
+      "inputs": "User statement and approval state",
+      "outputs": "Public printable summary",
+      "acceptance": "Receipts remain in private area",
+      "ownerRole": "Acceptance lead",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T09",
+      "priority": "P1",
+      "title": "Presentation",
+      "dependencies": [
+        "T02",
+        "T08"
+      ],
+      "inputs": "Public summary",
+      "outputs": "Standalone 16:9 draft and scripts",
+      "acceptance": "Draft renders with explicit evidence placeholders",
+      "ownerRole": "Presentation designer",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T10",
+      "priority": "P0",
+      "title": "Integration and QA",
+      "dependencies": [
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T08"
+      ],
+      "inputs": "Integrated checkout",
+      "outputs": "Unit, browser and layout evidence",
+      "acceptance": "Local routes and fallback verified",
+      "ownerRole": "QA lead",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T11",
+      "priority": "P1",
+      "title": "Deployment readiness",
+      "dependencies": [
+        "T10"
+      ],
+      "inputs": "Verified site build",
+      "outputs": "CI and release runbook",
+      "acceptance": "Root/subpath smoke and public allowlist",
+      "ownerRole": "Release engineer",
+      "localState": "complete",
+      "blocker": null,
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    },
+    {
+      "id": "T12",
+      "priority": "P1",
+      "title": "Public deploy and domain",
+      "dependencies": [
+        "T11"
+      ],
+      "inputs": "Explicit approval and confirmed target",
+      "outputs": "Verified public URL and rollback reference",
+      "acceptance": "HTTPS, static deep links and resources",
+      "ownerRole": "Release owner",
+      "localState": "blocked",
+      "blocker": "Awaiting user approval and release destination",
+      "retry": "Recheck the linked source or rerun the applicable acceptance command.",
+      "rollback": "Restore the previous verified local revision or release ref."
+    }
+  ]
+}

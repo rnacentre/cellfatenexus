@@ -1,0 +1,47 @@
+name: GitHub Pages
+on:
+  workflow_dispatch:
+    inputs:
+      base_path:
+        description: 'Leave blank for repository path, or enter / for a verified custom domain'
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/configure-pages@v5
+      - run: npm ci
+      - run: npm run validate && npm run lint && npm run typecheck && npm test
+      - name: Build with selected base
+        env:
+          SELECTED_BASE: ${{ inputs.base_path }}
+        run: |
+          if [ -n "$SELECTED_BASE" ] && [ "$SELECTED_BASE" != '/' ]; then exit 2; fi
+          PAGES_BASE="${SELECTED_BASE:-/${GITHUB_REPOSITORY#*/}/}" npm run build
+      - run: npm run scan:public
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

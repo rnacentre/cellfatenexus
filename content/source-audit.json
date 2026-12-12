@@ -1,0 +1,145 @@
+{
+  "verifiedAt": "2026-12-12T07:55:28+00:00",
+  "publications": {
+    "superscc": {
+      "doi": "10.1038/s41467-026-73054-8",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Unveiling gene modules at Atlas scale through hierarchical clustering of single-cell data",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "funders": []
+    },
+    "captain": {
+      "doi": "10.1038/s41467-026-72882-y",
+      "status": 200,
+      "method": "Crossref REST GET retry and publisher citation metadata",
+      "verifiedAt": "2026-12-12T08:07:53+00:00",
+      "title": "CAPTAIN: a multimodal foundation model pretrained on co-assayed single-cell RNA and protein",
+      "journal": null,
+      "year": 2026,
+      "funders": [
+        "National Natural Science Foundation of China"
+      ]
+    },
+    "mdcla": {
+      "doi": "10.1038/s41556-026-01971-3",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Developmental chronology of mouse embryo from 2-cell stage through birth",
+      "journal": "Nature Cell Biology",
+      "year": 2026,
+      "funders": []
+    },
+    "sctfbridge": {
+      "doi": "10.1038/s41467-025-64227-y",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "scTFBridge: a disentangled deep generative model informed by TF-motif binding for gene regulation inference in single-cell multi-omics",
+      "journal": "Nature Communications",
+      "year": 2025,
+      "funders": []
+    },
+    "sccafd": {
+      "doi": "10.1038/s41467-024-55213-x",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Alleviating batch effects in cell type deconvolution with SCCAF-D",
+      "journal": "Nature Communications",
+      "year": 2024,
+      "funders": []
+    },
+    "polyomino": {
+      "doi": "10.1101/gr.280532.125",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Polyomino reconstructs spatial transcriptomic profiles with single-cell resolution via a region-allocation method",
+      "journal": "Genome Research",
+      "year": 2025,
+      "funders": [
+        "National Key R&D Program of China",
+        "National Natural Science Foundation of China",
+        "Major Project of Guangzhou National Laboratory",
+        "Science and Technology Planning Project of Guangdong Province, China"
+      ]
+    },
+    "spagda": {
+      "doi": "10.1093/bib/bbae576",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Graph domain adaptation–based framework for gene expression enhancement and cell type identification in large-scale spatially resolved transcriptomics",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2024,
+      "funders": [
+        "Guangzhou Young Top Talent Program",
+        "Guangdong Provincial Pearl River Talents Program",
+        "Youth Science Foundation of Guangzhou National Laboratory",
+        "R&D Programs of Guangzhou Laboratory",
+        "Major Project of Guangzhou National Laboratory",
+        "Major Project of Guangzhou National Laboratory",
+        "National Natural Science Foundation of China",
+        "National Key R&D Program of China"
+      ]
+    },
+    "scphase": {
+      "doi": "10.1186/s13073-026-01598-x",
+      "status": 200,
+      "method": "Crossref REST GET",
+      "verifiedAt": "2026-12-12T07:55:29+00:00",
+      "title": "Exploring phenotype-related single-cells through attention-enhanced representation learning",
+      "journal": "Genome Medicine",
+      "year": 2026,
+      "funders": [
+        "Prevention and Control of Emerging and Major Infectious Diseases-National Science and Technology Major Project",
+        "National Key Research and Development Program of China",
+        "the Self-supporting Program of Guangzhou Laboratory",
+        "Guangdong Basic and Applied Basic Research Foundation",
+        "the Major Project of Guangzhou National Laboratory",
+        "National Natural Science Foundation of China"
+      ]
+    }
+  },
+  "platform": {
+    "status": 502,
+    "method": "HTTPS GET",
+    "verifiedAt": "2026-12-12T07:55:28+00:00",
+    "headers": {
+      "Content-Security-Policy": null,
+      "X-Frame-Options": null,
+      "Access-Control-Allow-Origin": null
+    }
+  },
+  "repository": {
+    "status": 200,
+    "method": "GitHub REST GET",
+    "verifiedAt": "2026-12-12T07:55:28+00:00",
+    "url": "https://github.com/shenrb/SpaGDA",
+    "branch": "main",
+    "license": "GPL-3.0",
+    "releaseStatus": 200,
+    "release": "beta",
+    "commit": "d88b5401199efb80154dc448e7151c494d2329ac",
+    "readmeStatus": 200,
+    "readme": "https://github.com/shenrb/SpaGDA#readme",
+    "hasInstallCommands": false
+  },
+  "captainRepository": {
+    "status": 200,
+    "method": "Publisher code availability and GitHub REST GET",
+    "verifiedAt": "2026-12-12T08:07:53+00:00",
+    "url": "https://github.com/iamjiboya/CAPTAIN",
+    "branch": "main",
+    "license": "MIT",
+    "releaseStatus": 200,
+    "release": "v1.0.0",
+    "commit": "19a94cbe8d859ce9f89b7f480f7faaa234935a4b",
+    "readmeStatus": 200,
+    "readme": "https://github.com/iamjiboya/CAPTAIN/blob/main/README.md"
+  }
+}
