@@ -3,7 +3,7 @@ import { Link, NavLink, Route, Routes, useLocation, useParams } from 'react-rout
 import { ArrowLeft, ArrowUpRight, Atom, BookOpen, Box, CircuitBoard, Database, FileCheck2, Globe2, LayoutGrid, Maximize, Menu, Minimize, Moon, Search, Sun, X } from 'lucide-react';
 import { Preferences, usePreferences } from './context';
 import { DomainMap, info, SummaryMetrics } from '../features/DomainMap';
-import { all, find, label, registry, related } from '../registry/data';
+import { all, find, label, platformUrl, registry, related } from '../registry/data';
 import type { Entity, Language } from '../registry/schema';
 
 const SceneViews=lazy(()=>import('../features/SceneViews'));
@@ -21,7 +21,16 @@ const pathOf=(item:Entity)=>nav.find(n=>'type' in n&&n.type===item.type)?.path+'
 function Overview() {
   const {say}=usePreferences();
   return <>
-    <header className="intro"><div className="eyebrow"><span className="tiny-dot"/>{say('CELL FATE · SCIENTIFIC EXPLORATION','CELL FATE · 科研探索')}</div><h1>{say('Cell Fate Simulation & Dynamics','细胞命运决定计算模拟与仿真平台')}</h1><p>{say('Explore how multi-modal observations describe cell states, explain regulation, quantify populations, map space and relate to phenotype.','从多模态观测出发，描述细胞状态、解释候选调控、量化群体变化、定位空间并关联表型。')}</p></header>
+    <header className="intro overview-intro">
+      <div>
+        <div className="eyebrow"><span className="tiny-dot"/>{say('CELL FATE · SCIENTIFIC EXPLORATION','CELL FATE · 科研探索')}</div>
+        <h1>{say('Cell Fate Simulation & Dynamics','细胞命运决定计算模拟与仿真平台')}</h1>
+        <p>{say('Explore how multi-modal observations describe cell states, explain regulation, quantify populations, map space and relate to phenotype.','从多模态观测出发，描述细胞状态、解释候选调控、量化群体变化、定位空间并关联表型。')}</p>
+      </div>
+      <a className="primary-button" href={platformUrl} target="_blank" rel="noreferrer">
+        {say('Open visualization platform','打开可视化平台')}
+      </a>
+    </header>
     <SummaryMetrics/><DomainMap/>
     <div className="quick-links">{nav.slice(1).map(n=><Link key={n.path} to={n.path} className="panel quick-link"><n.icon size={18}/><span><strong>{say(n.en,n.zh)}</strong><small>{say(n.detailEn,n.detailZh)}</small></span><ArrowUpRight size={12}/></Link>)}</div>
   </>;

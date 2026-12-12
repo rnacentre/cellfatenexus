@@ -18,6 +18,7 @@ test('CAPTAIN links to paired data, publication and public code',async({page})=>
 });
 test('spatial site status and offline fallback',async({page})=>{
   await english(page);
+  await expect(page.getByRole('link',{name:'Open visualization platform'})).toHaveAttribute('href','https://visual-simulation-platform.app.bio-it.tech/');
   await page.getByRole('button',{name:'Spatial',exact:true}).first().click();
   await page.getByRole('link',{name:'Explore scene'}).click();
   await expect(page.getByText('HTTP 502',{exact:false})).toBeVisible();
