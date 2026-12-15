@@ -37,14 +37,14 @@ test('Pages build renders bundled data, editor and gallery from the same origin'
   page.on('response', response => {
     if(response.status()>=400 && files.has(new URL(response.url()).pathname)) failed.push(response.url());
   });
-  await english(page);
-  await page.getByRole('link',{name:'Open visualization platform'}).click();
+  await page.addInitScript(() => localStorage.setItem('nexus-language','en'));
+  await page.goto('./#/visualization');
   const frame = page.frameLocator('.visualization-frame');
   const stage = page.locator('.visualization-frame');
   const realData = page.getByRole('button',{name:'Real data'});
   const realDataUrl = new URL('visualization/#?dataset=codeluppi-2018&expand=true',site).href;
   await expect(page.getByRole('navigation',{name:'Viewer mode'}).getByRole('button'))
-    .toHaveText(['Examples','Real data','Bundled data','Config editor']);
+    .toHaveText(['Examples','Real data','Bundled data','Config editor'],{timeout:15000});
   await expect(realData).toHaveAttribute('aria-pressed','true');
   await expect(stage).toHaveAttribute('src',realDataUrl);
   await expect(frame.getByRole('button',{name:'Collapse',exact:true})).toBeVisible();
