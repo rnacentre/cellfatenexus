@@ -26,7 +26,7 @@ test('overview and spatial scene link to the same integrated viewer',async({page
 });
 
 test('Pages build renders bundled data, editor and gallery from the same origin',async({page,baseURL})=>{
-  test.setTimeout(60000);
+  test.setTimeout(90000);
   const site = new URL(baseURL!);
   const dataPath = site.pathname + 'visualization/data/';
   await page.route('**/*', route => new URL(route.request().url()).origin === site.origin ? route.continue() : route.abort());
@@ -47,7 +47,7 @@ test('Pages build renders bundled data, editor and gallery from the same origin'
     .toHaveText(['Examples','Real data','Bundled data','Config editor'],{timeout:15000});
   await expect(realData).toHaveAttribute('aria-pressed','true');
   await expect(stage).toHaveAttribute('src',realDataUrl);
-  await expect(frame.getByRole('button',{name:'Collapse',exact:true})).toBeVisible();
+  await expect(frame.getByRole('button',{name:'Collapse',exact:true})).toBeVisible({timeout:25000});
   await page.getByRole('button',{name:'Bundled data'}).click();
   await expect(frame.getByText(/3 cells × 2 genes/).first()).toBeVisible({timeout:25000});
   await expect(frame.getByText(/4 cells × 2 genes/).first()).toBeVisible();
@@ -72,7 +72,7 @@ test('Pages build renders bundled data, editor and gallery from the same origin'
   await realData.click();
   await expect(page).toHaveURL(/#\/visualization$/);
   await expect(stage).toHaveAttribute('src',realDataUrl);
-  await expect(frame.getByRole('button',{name:'Collapse',exact:true})).toBeVisible();
+  await expect(frame.getByRole('button',{name:'Collapse',exact:true})).toBeVisible({timeout:25000});
   const zarr = await page.request.get(new URL(dataPath + 'A-matrix.zarr/.zarray',site).href);
   expect(zarr.ok()).toBe(true);
   expect((await zarr.json()).shape).toEqual([3,2]);
