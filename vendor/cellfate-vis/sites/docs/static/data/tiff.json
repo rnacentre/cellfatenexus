@@ -1,0 +1,35 @@
+{
+  "version": "1.0.17",
+  "name": "OME TIFF validation",
+  "description": "Customer review validation dataset",
+  "datasets": [
+    {
+      "uid": "D1",
+      "name": "OME image",
+      "files": [
+        {
+          "fileType": "image.ome-tiff",
+          "url": "http://127.0.0.1:18765/data/test.ome.tiff"
+        }
+      ]
+    }
+  ],
+  "initStrategy": "auto",
+  "coordinationSpace": {},
+  "layout": [
+    {
+      "component": "spatial",
+      "x": 0,
+      "y": 0,
+      "w": 8,
+      "h": 8
+    },
+    {
+      "component": "layerController",
+      "x": 8,
+      "y": 0,
+      "w": 4,
+      "h": 8
+    }
+  ]
+}

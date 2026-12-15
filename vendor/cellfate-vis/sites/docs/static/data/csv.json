@@ -1,0 +1,69 @@
+{
+  "version": "1.0.17",
+  "name": "CSV validation",
+  "description": "Customer review validation dataset",
+  "datasets": [
+    {
+      "uid": "DA",
+      "name": "Dataset A",
+      "files": [
+        {
+          "fileType": "obsEmbedding.csv",
+          "url": "http://127.0.0.1:18765/data/A.csv",
+          "options": {
+            "obsIndex": "cell_id",
+            "obsEmbedding": [
+              "x",
+              "y"
+            ]
+          },
+          "coordinationValues": {
+            "embeddingType": "UMAP"
+          }
+        },
+        {
+          "fileType": "obsSets.csv",
+          "url": "http://127.0.0.1:18765/data/A.csv",
+          "options": {
+            "obsIndex": "cell_id",
+            "obsSets": [
+              {
+                "name": "Groups",
+                "column": "group"
+              }
+            ]
+          }
+        },
+        {
+          "fileType": "obsFeatureMatrix.expression-matrix.zarr",
+          "url": "http://127.0.0.1:18765/data/A-matrix.zarr"
+        }
+      ]
+    }
+  ],
+  "initStrategy": "auto",
+  "coordinationSpace": {
+    "embeddingType": {
+      "A": "UMAP"
+    }
+  },
+  "layout": [
+    {
+      "component": "scatterplot",
+      "x": 0,
+      "y": 0,
+      "w": 7,
+      "h": 7,
+      "coordinationScopes": {
+        "embeddingType": "A"
+      }
+    },
+    {
+      "component": "obsSets",
+      "x": 7,
+      "y": 0,
+      "w": 5,
+      "h": 7
+    }
+  ]
+}

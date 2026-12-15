@@ -22,8 +22,12 @@ jobs:
         with:
           node-version: '24'
           cache: npm
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.5.0
       - uses: actions/configure-pages@v5
       - run: npm ci
+      - run: pnpm --dir vendor/cellfate-vis install --frozen-lockfile
       - run: npm run validate && npm run lint && npm run typecheck && npm test
       - name: Build with selected base
         env:
@@ -32,9 +36,15 @@ jobs:
           if [ -n "$SELECTED_BASE" ] && [ "$SELECTED_BASE" != '/' ]; then exit 2; fi
           PAGES_BASE="${SELECTED_BASE:-/${GITHUB_REPOSITORY#*/}/}" npm run build
       - run: npm run scan:public
-      - uses: actions/upload-pages-artifact@v3
+      # Upload the tar itself so .zarray, .zgroup and .zattrs are retained.
+      - name: Pack static site with Zarr metadata
+        run: tar --dereference --hard-dereference --directory dist -cf "$RUNNER_TEMP/artifact.tar" .
+      - uses: actions/upload-artifact@v4
         with:
-          path: dist
+          name: github-pages
+          path: ${{ runner.temp }}/artifact.tar
+          retention-days: 1
+          if-no-files-found: error
   deploy:
     needs: build
     runs-on: ubuntu-latest

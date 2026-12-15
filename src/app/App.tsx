@@ -1,17 +1,19 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, Atom, BookOpen, Box, CircuitBoard, Database, FileCheck2, Globe2, LayoutGrid, Maximize, Menu, Minimize, Moon, Search, Sun, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Atom, BookOpen, Box, CircuitBoard, Database, FileCheck2, Globe2, LayoutGrid, Maximize, Menu, Minimize, Moon, ScanLine, Search, Sun, X } from 'lucide-react';
 import { Preferences, usePreferences } from './context';
 import { DomainMap, info, SummaryMetrics } from '../features/DomainMap';
-import { all, find, label, platformUrl, registry, related } from '../registry/data';
+import { all, find, label, registry, related } from '../registry/data';
 import type { Entity, Language } from '../registry/schema';
 
 const SceneViews=lazy(()=>import('../features/SceneViews'));
+const Visualization=lazy(()=>import('../features/Visualization'));
 const nav = [
   {path:'/',icon:LayoutGrid,en:'Overview',zh:'总览',detailEn:'Five-domain research framework',detailZh:'五域科研总体框架'},
   {path:'/atlas',icon:Database,en:'Data Atlas',zh:'数据图谱',type:'dataset',detailEn:'Datasets, provenance and access',detailZh:'数据、来源与访问'},
   {path:'/engines',icon:CircuitBoard,en:'Computational Engines',zh:'计算引擎',type:'method',detailEn:'Methods and scientific evidence',detailZh:'方法原理与科学证据'},
   {path:'/studio',icon:Box,en:'Simulation Studio',zh:'仿真工作室',type:'scene',detailEn:'Local scenes and visual exploration',detailZh:'本地场景与可视化'},
+  {path:'/visualization',icon:ScanLine,en:'Visualization',zh:'可视化平台',detailEn:'Interactive datasets and config editor',detailZh:'交互数据与配置编辑器'},
   {path:'/software',icon:Atom,en:'Software Hub',zh:'软件中心',type:'repository',detailEn:'Code, releases and licenses',detailZh:'代码、版本与许可'},
   {path:'/publications',icon:BookOpen,en:'Publications',zh:'论文成果',type:'publication',detailEn:'Research bibliography',detailZh:'科研论文目录'},
   {path:'/deliverables',icon:FileCheck2,en:'Deliverables',zh:'成果汇交',type:'evidence',detailEn:'Submission and acceptance evidence',detailZh:'交付与验收状态'},
@@ -27,9 +29,9 @@ function Overview() {
         <h1>{say('Cell Fate Simulation & Dynamics','细胞命运决定计算模拟与仿真平台')}</h1>
         <p>{say('Explore how multi-modal observations describe cell states, explain regulation, quantify populations, map space and relate to phenotype.','从多模态观测出发，描述细胞状态、解释候选调控、量化群体变化、定位空间并关联表型。')}</p>
       </div>
-      <a className="primary-button" href={platformUrl} target="_blank" rel="noreferrer">
+      <Link className="primary-button" to="/visualization">
         {say('Open visualization platform','打开可视化平台')}
-      </a>
+      </Link>
     </header>
     <SummaryMetrics/><DomainMap/>
     <div className="quick-links">{nav.slice(1).map(n=><Link key={n.path} to={n.path} className="panel quick-link"><n.icon size={18}/><span><strong>{say(n.en,n.zh)}</strong><small>{say(n.detailEn,n.detailZh)}</small></span><ArrowUpRight size={12}/></Link>)}</div>
@@ -123,7 +125,6 @@ function Detail({section}:{section:(typeof nav)[number]}) {
       </aside>
     </div>
     {item.type==='scene'&&<div className="scene-area"><Suspense fallback={<p>{say('Loading scene','加载场景')}</p>}><SceneViews item={item}/></Suspense></div>}
-    {item.type==='scene'&&item.entryUrl&&<Link className="text-link" to="/studio/scene.cell-state">{say('Open local fallback preview','打开本地备用预览')} <ArrowUpRight size={15}/></Link>}
   </>;
 }
 function Missing() {
@@ -176,7 +177,7 @@ export default function App() {
     </header>
     <aside className={'sidebar'+(mobile?' mobile-open':'')}><nav aria-label={say('Main navigation','主导航')}><div className="eyebrow nav-label">{say('WORKSPACE','科研工作台')}</div>{nav.map(n=><NavLink key={n.path} to={n.path} end={n.path==='/'} aria-label={say(n.en,n.zh)} title={say(n.en,n.zh)}><n.icon size={18}/><span>{say(n.en,n.zh)}</span></NavLink>)}</nav><div className="sidebar-foot"><div className="tiny-dot"/><span>{say('Local research workspace','本地科研工作区')}</span></div></aside>
     <main id="main-content" tabIndex={-1}>{present&&fullError&&<p className="source-note">{say('Presentation layout active. Browser fullscreen unavailable.','汇报布局已启用，浏览器全屏不可用。')}</p>}
-      <Routes><Route path="/" element={<Overview/>}/>{nav.slice(1).map(n=><Route key={n.path} path={n.path}><Route index element={<Collection key={n.path} section={n}/>}/><Route path=":id" element={<Detail key={pathname} section={n}/>}/></Route>)}<Route path="*" element={<Missing/>}/></Routes>
+      <Routes><Route path="/" element={<Overview/>}/><Route path="/visualization" element={<Suspense fallback={<p>{say('Loading visualization','加载可视化')}</p>}><Visualization/></Suspense>}/>{nav.filter(n=>'type' in n).map(n=><Route key={n.path} path={n.path}><Route index element={<Collection key={n.path} section={n}/>}/><Route path=":id" element={<Detail key={pathname} section={n}/>}/></Route>)}<Route path="*" element={<Missing/>}/></Routes>
     </main>
     {search&&<SearchDialog close={()=>setSearch(false)}/>}
   </div></Preferences.Provider>;

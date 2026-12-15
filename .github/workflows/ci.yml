@@ -14,12 +14,20 @@ jobs:
         with:
           node-version: '24'
           cache: npm
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9.5.0
       - run: npm ci
+      - run: pnpm --dir vendor/cellfate-vis install --frozen-lockfile
       - run: npm run validate
       - run: npm run lint
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+        env:
+          PAGES_BASE: /cellfatenexus/
       - run: npm run scan:public
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
+        env:
+          PAGES_BASE: /cellfatenexus/

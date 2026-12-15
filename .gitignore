@@ -6,3 +6,9 @@ playwright-report/
 test-results/
 *.local
 .DS_Store
+public/visualization/
+vendor/cellfate-vis/**/dist-tsc/
+vendor/cellfate-vis/sites/docs/.docusaurus/
+vendor/cellfate-vis/sites/docs/.cache/
+vendor/cellfate-vis/sites/docs/dist-root/
+*.tsbuildinfo

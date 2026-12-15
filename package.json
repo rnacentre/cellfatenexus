@@ -4,14 +4,15 @@
   "description": "Local-first cell fate simulation and dynamics research portal",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm run build:visualization && vite build",
     "preview": "vite preview --host 127.0.0.1",
     "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
     "validate": "tsx scripts/validate.ts",
     "test": "tsx --test tests/unit/*.test.ts",
     "test:e2e": "playwright test",
-    "scan:public": "node scripts/scan-public.mjs"
+    "scan:public": "node scripts/scan-public.mjs",
+    "build:visualization": "node scripts/build-visualization.mjs"
   },
   "keywords": [],
   "author": "",

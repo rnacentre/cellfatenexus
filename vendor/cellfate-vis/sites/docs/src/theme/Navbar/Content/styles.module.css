@@ -1,0 +1,23 @@
+.navbarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 20px;
+}
+
+.navbarLeft {
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: 2px;
+}
+
+.navbarRight {
+  flex: 0 0 auto;
+}
+
+@media screen and (max-width: 996px) {
+  .navbarLeft :global(.navbar__item) {
+    display: none;
+  }
+}

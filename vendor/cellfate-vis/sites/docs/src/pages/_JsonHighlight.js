@@ -1,0 +1,56 @@
+/* eslint-disable react/jsx-key */
+import React, { useEffect, useState } from 'react';
+import clsx from 'clsx';
+import { useNexusTheme } from './_use-nexus-theme.js';
+import { Highlight } from 'prism-react-renderer';
+import copy from 'copy-text-to-clipboard';
+import { getHighlightTheme } from './_highlight-theme.js';
+
+import styles from './styles.module.css';
+
+export default function JsonHighlight(props) {
+  const { json, onTranslate } = props;
+  const isDarkTheme = useNexusTheme() === 'dark';
+  const highlightTheme = getHighlightTheme(isDarkTheme);
+  const [showCopied, setShowCopied] = useState(false);
+
+  const jsonCode = JSON.stringify(json, null, 2);
+
+  const handleCopyCode = () => {
+    setShowCopied(copy(jsonCode));
+    setTimeout(() => setShowCopied(false), 2000);
+  };
+
+  useEffect(() => {
+    onTranslate?.(jsonCode);
+  }, [jsonCode, onTranslate]);
+
+  // Adapted from https://github.com/FormidableLabs/prism-react-renderer/blob/master/README.md#usage
+  return (
+    <Highlight code={jsonCode} language="json" theme={highlightTheme}>
+      {({
+        className, style, tokens, getLineProps, getTokenProps,
+      }) => (
+        <div className={styles.copyButtonContainer}>
+          <pre className={clsx(className, styles.viewConfigPreviewJSCode)} style={style}>
+            {tokens.map((line, i) => (
+              <div {...getLineProps({ line, key: i })}>
+                {line.map((token, key) => (
+                  <span {...getTokenProps({ token, key })} />
+                ))}
+              </div>
+            ))}
+          </pre>
+          <button
+            type="button"
+            aria-label="Copy code to clipboard"
+            className={styles.copyButton}
+            onClick={handleCopyCode}
+          >
+            {showCopied ? 'Copied' : 'Copy'}
+          </button>
+        </div>
+      )}
+    </Highlight>
+  );
+}

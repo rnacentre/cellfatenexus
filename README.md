@@ -10,19 +10,21 @@ Use Node.js 24 LTS or a compatible newer version.
 
 ```sh
 npm ci
-npm run dev
+pnpm --dir vendor/cellfate-vis install --frozen-lockfile
+npm run build
+npm run preview
 npm run validate
 npm run lint
 npm run typecheck
 npm test
-npm run build
 npm run scan:public
-npm run preview
 npx playwright install chromium
 npm run test:e2e
 ```
 
-Use `PLAYWRIGHT_CHROME` to test with installed Chrome. Set `NEXUS_SCREENSHOTS=docs/screenshots` to save browser captures. The project uses hash routes and supports repository Pages paths and domain roots.
+Use pnpm 9.5.0 for the vendored visualization workspace. The Visualization page opens the Codeluppi et al. (2018) osmFISH mouse cortex dataset in Vitessce by default. Use **Bundled data** for offline samples. The config editor and online example gallery are also available inside Nexus. Online datasets and optional gene annotation services use their source hosts.
+
+Run `npm run build:visualization` before `npm run dev` when developing the portal. Rebuild it when changing the vendored viewer. Use `PLAYWRIGHT_CHROME` to test with installed Chrome and build with the same `PAGES_BASE` used by the test server. The project uses hash routes and supports repository Pages paths and domain roots.
 
 - [Audit](docs/audit.md) and [gaps](docs/gaps.md)
 - [Architecture](docs/architecture.md) and [design](docs/design.md)

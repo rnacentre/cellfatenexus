@@ -1,0 +1,1657 @@
+[
+  {
+    "file": "A.csv",
+    "bytes": 64,
+    "sha256": "1a89b09f09170f7d76a5546e4e8bb9276eaaaf5a1bec18d4b6b44a200d0f1aba"
+  },
+  {
+    "file": "ann.json",
+    "bytes": 1662,
+    "sha256": "215fcf81b9b497b3c22f2772c0e07a3d4e3b7a10bf2688da931a24be7d9589f3"
+  },
+  {
+    "file": "B.csv",
+    "bytes": 79,
+    "sha256": "730c2e68d430ff08943b67c7ca7c07508f6f3dee0f0a6f9e676ce9020baf582a"
+  },
+  {
+    "file": "csv.json",
+    "bytes": 1487,
+    "sha256": "b31db77f95a088c189ec7802b879aaa036c056a28f182a94fce877972d973192"
+  },
+  {
+    "file": "dual.json",
+    "bytes": 5419,
+    "sha256": "6b88874f24856be4452c3d6b5b58609994558c433d8de5738e16d3578d2e92ee"
+  },
+  {
+    "file": "empty-export.json",
+    "bytes": 2960,
+    "sha256": "d96d6f2f5af5055a68e8dc7cdd08228bd86aedd67f5aa6836a4796f001da8e72"
+  },
+  {
+    "file": "empty-sets.json",
+    "bytes": 231,
+    "sha256": "297471d24a347bb4ad4c887b64ba6841c4f91846213c80f818f27d2325827b0c"
+  },
+  {
+    "file": "mu.json",
+    "bytes": 1678,
+    "sha256": "100159583295202fd6281b33430772a8b5d51a77429d70264bb716a62b5feff8"
+  },
+  {
+    "file": "ome.json",
+    "bytes": 652,
+    "sha256": "f93f9dd1596f18c035cd0bf7c35fc0c8ee74859202790bcbbc6fba47c8008807"
+  },
+  {
+    "file": "plain.json",
+    "bytes": 673,
+    "sha256": "4d0ab4b8c1e33dce8263b4f99062f3890f0b456469a2a723617c0c5cf348fcb8"
+  },
+  {
+    "file": "reference.json",
+    "bytes": 751,
+    "sha256": "60edff6b884b31680b8f364983d49694a9b781eefe9bd381588015fe8b665e61"
+  },
+  {
+    "file": "test.ome.tiff",
+    "bytes": 4598,
+    "sha256": "c35fcb927f1a1ad0638c6d4d773b6a9422bf26f28784a4657dfc20d27379c3a1"
+  },
+  {
+    "file": "tiff.json",
+    "bytes": 647,
+    "sha256": "cd37243db6bc6c19fab924b2c88bcbd3cab4556af672aae27fefaf86264a2da1"
+  },
+  {
+    "file": "A-matrix.zarr/.zarray",
+    "bytes": 194,
+    "sha256": "0913bc25456cc15a440486335e83eb6b97c2abccf0e72bb41a2118107c740fce"
+  },
+  {
+    "file": "A-matrix.zarr/.zattrs",
+    "bytes": 105,
+    "sha256": "06b4cf8b78776e6699b3465728aa8e231a138dedabb03bf926916913d942d907"
+  },
+  {
+    "file": "A-matrix.zarr/0.0",
+    "bytes": 24,
+    "sha256": "68358fd240b33e1e1a93269d09736b1f1d079618cd693f52e99c18f199e4c6ec"
+  },
+  {
+    "file": "ann.adata.zarr/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "B-matrix.zarr/.zarray",
+    "bytes": 194,
+    "sha256": "2aaf2e914287977dc78fe8ecb8d1ef4200c6e54f8485f657384e41d93b874ed5"
+  },
+  {
+    "file": "B-matrix.zarr/.zattrs",
+    "bytes": 117,
+    "sha256": "c003e037220ac58e18baa27aac8c8fdf9cea35dfde5177157ffb8f46496ede4c"
+  },
+  {
+    "file": "B-matrix.zarr/0.0",
+    "bytes": 32,
+    "sha256": "8f3bd98a181cf0f188d7e60e0b28724e1c27d54b119be9a6b595e73859efce6e"
+  },
+  {
+    "file": "blobs.sdata.zarr/.zattrs",
+    "bytes": 115,
+    "sha256": "2b820bf506ee7b42280740e6196486a5567ab8fb4acfa1f2bfd8561787379dc3"
+  },
+  {
+    "file": "blobs.sdata.zarr/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/zmetadata",
+    "bytes": 39280,
+    "sha256": "cb4e6bae13acebda8a2d89f7d6d11e4ae70abaa02cc1ff144fe24a66e4652ba0"
+  },
+  {
+    "file": "mu.zarr/.zattrs",
+    "bytes": 138,
+    "sha256": "16c01838182874d562c12000660eccd07a1e9eb06c3f590e042c12da7bc6ddb4"
+  },
+  {
+    "file": "mu.zarr/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "test.ome.zarr/.zattrs",
+    "bytes": 980,
+    "sha256": "d35aa1b9902d63d87f08511a37aefce518e36835b9cee234cecd2b6c9f705cb8"
+  },
+  {
+    "file": "test.ome.zarr/.zgroup",
+    "bytes": 24,
+    "sha256": "7f261d8950c015f30eb2ba7f7c3d2e51c49b54b63c0450b9fb80a8ea417edcea"
+  },
+  {
+    "file": "ann.adata.zarr/layers/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.adata.zarr/obs/.zattrs",
+    "bytes": 139,
+    "sha256": "f6d6234dd32d89e29f2fe605d0d3a9f16a4841640263d3850047568aa10e6636"
+  },
+  {
+    "file": "ann.adata.zarr/obs/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.adata.zarr/obsm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.adata.zarr/var/.zattrs",
+    "bytes": 117,
+    "sha256": "bc06d118c740b7bbc52cf3e54e195d75e216eda36de7044727a034141dec1c19"
+  },
+  {
+    "file": "ann.adata.zarr/var/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.adata.zarr/X/.zarray",
+    "bytes": 335,
+    "sha256": "0620de5039966f30e11d65b2f73948005e06579bcf47c298deee88ab21983310"
+  },
+  {
+    "file": "ann.adata.zarr/X/0.0",
+    "bytes": 66,
+    "sha256": "8e9f2deb8b98996713a6b77af6ec012ad5a48b5814a1fb780fa7a172706f987b"
+  },
+  {
+    "file": "ann.adata.zarr/layers/float32/.zarray",
+    "bytes": 335,
+    "sha256": "0620de5039966f30e11d65b2f73948005e06579bcf47c298deee88ab21983310"
+  },
+  {
+    "file": "ann.adata.zarr/layers/float32/0.0",
+    "bytes": 66,
+    "sha256": "8e9f2deb8b98996713a6b77af6ec012ad5a48b5814a1fb780fa7a172706f987b"
+  },
+  {
+    "file": "ann.adata.zarr/layers/int32/.zarray",
+    "bytes": 333,
+    "sha256": "5a9ff7b3977e839dd9c93f7ecd1fec3152048c3cc918e9ba16aa3d18508b8a8e"
+  },
+  {
+    "file": "ann.adata.zarr/layers/int32/0.0",
+    "bytes": 54,
+    "sha256": "7b9c213ab941dbf8ba09aa5055b4760bb32f2e0ef53cef93b310d8dc169f37d6"
+  },
+  {
+    "file": "ann.adata.zarr/layers/int64/.zarray",
+    "bytes": 333,
+    "sha256": "909b6f9e1f655ef4c956fc6a5156b406d9989bba39304d3db9a6198d96382c62"
+  },
+  {
+    "file": "ann.adata.zarr/layers/int64/0.0",
+    "bytes": 55,
+    "sha256": "3348b34fefbf34782366364902480b4976344c32e1f52fb533df70dc92f567a7"
+  },
+  {
+    "file": "ann.adata.zarr/obs/leiden/.zarray",
+    "bytes": 309,
+    "sha256": "c68918fac37b9af664b7a523f1a3c993beb7e87f90e9d664dbe660ab1a6a1b8e"
+  },
+  {
+    "file": "ann.adata.zarr/obs/leiden/.zattrs",
+    "bytes": 43,
+    "sha256": "9e7c03cb6dbca72cf68922659a4103a83a4b115a6d39e0cd35bb3976bca0e10d"
+  },
+  {
+    "file": "ann.adata.zarr/obs/leiden/0",
+    "bytes": 19,
+    "sha256": "eeeb2b15e7e06ba6c6ba9decac08af6ca3237b6fa1cd5913c749ab3207c2fa6c"
+  },
+  {
+    "file": "ann.adata.zarr/obs/_index/.zarray",
+    "bytes": 361,
+    "sha256": "2583a568431523aa5d3119c783ac84f5c9b68b4afa4e56b4d73e095aa531ec59"
+  },
+  {
+    "file": "ann.adata.zarr/obs/_index/0",
+    "bytes": 41,
+    "sha256": "08b8beba2a2ee5f8aee3f218afd3cefcf2f039133bc24d37c9516d354a075535"
+  },
+  {
+    "file": "ann.adata.zarr/obs/__categories/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.adata.zarr/obs/__categories/leiden/.zarray",
+    "bytes": 361,
+    "sha256": "9ae4edc492240944635cd7ca9d3c94a97519e7172396901907e0ebab0e4c45e9"
+  },
+  {
+    "file": "ann.adata.zarr/obs/__categories/leiden/.zattrs",
+    "bytes": 24,
+    "sha256": "2a9fb95bd3083373f30be1edd10d0473e71d4286f1d44bea83199b2b8aa55aaa"
+  },
+  {
+    "file": "ann.adata.zarr/obs/__categories/leiden/0",
+    "bytes": 30,
+    "sha256": "f01145331bb72ad79d41e5c3611c91c5ad8a41f464adf2c95f4bdb75db941fa0"
+  },
+  {
+    "file": "ann.adata.zarr/obsm/X_umap/.zarray",
+    "bytes": 331,
+    "sha256": "d935d7272fab698ab365b30a196656f9f552d2384e42a56f41999c178b7d3e16"
+  },
+  {
+    "file": "ann.adata.zarr/obsm/X_umap/0.0",
+    "bytes": 40,
+    "sha256": "07cba57dc630eaffa9b3f84941d3652173279ca311029a7e65c0244ff2ecbd2f"
+  },
+  {
+    "file": "ann.adata.zarr/var/_index/.zarray",
+    "bytes": 363,
+    "sha256": "4145dc4f0bb1daed737b818636eea83ad8e60a6d60e140ede8cf3c6218e8d334"
+  },
+  {
+    "file": "ann.adata.zarr/var/_index/0",
+    "bytes": 110,
+    "sha256": "c13c608864ee78fbe0283a13469dff95274e07afcd1ab69747b1c15dc27dac21"
+  },
+  {
+    "file": "ann.zarr/layers/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/obs/.zattrs",
+    "bytes": 139,
+    "sha256": "f6d6234dd32d89e29f2fe605d0d3a9f16a4841640263d3850047568aa10e6636"
+  },
+  {
+    "file": "ann.zarr/obs/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/obsm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/var/.zattrs",
+    "bytes": 117,
+    "sha256": "bc06d118c740b7bbc52cf3e54e195d75e216eda36de7044727a034141dec1c19"
+  },
+  {
+    "file": "ann.zarr/var/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/X/.zarray",
+    "bytes": 335,
+    "sha256": "0620de5039966f30e11d65b2f73948005e06579bcf47c298deee88ab21983310"
+  },
+  {
+    "file": "ann.zarr/X/0.0",
+    "bytes": 66,
+    "sha256": "8e9f2deb8b98996713a6b77af6ec012ad5a48b5814a1fb780fa7a172706f987b"
+  },
+  {
+    "file": "ann.zarr/layers/float32/.zarray",
+    "bytes": 335,
+    "sha256": "0620de5039966f30e11d65b2f73948005e06579bcf47c298deee88ab21983310"
+  },
+  {
+    "file": "ann.zarr/layers/float32/0.0",
+    "bytes": 66,
+    "sha256": "8e9f2deb8b98996713a6b77af6ec012ad5a48b5814a1fb780fa7a172706f987b"
+  },
+  {
+    "file": "ann.zarr/layers/int32/.zarray",
+    "bytes": 333,
+    "sha256": "5a9ff7b3977e839dd9c93f7ecd1fec3152048c3cc918e9ba16aa3d18508b8a8e"
+  },
+  {
+    "file": "ann.zarr/layers/int32/0.0",
+    "bytes": 54,
+    "sha256": "7b9c213ab941dbf8ba09aa5055b4760bb32f2e0ef53cef93b310d8dc169f37d6"
+  },
+  {
+    "file": "ann.zarr/layers/int64/.zarray",
+    "bytes": 333,
+    "sha256": "909b6f9e1f655ef4c956fc6a5156b406d9989bba39304d3db9a6198d96382c62"
+  },
+  {
+    "file": "ann.zarr/layers/int64/0.0",
+    "bytes": 55,
+    "sha256": "3348b34fefbf34782366364902480b4976344c32e1f52fb533df70dc92f567a7"
+  },
+  {
+    "file": "ann.zarr/obs/leiden/.zarray",
+    "bytes": 309,
+    "sha256": "c68918fac37b9af664b7a523f1a3c993beb7e87f90e9d664dbe660ab1a6a1b8e"
+  },
+  {
+    "file": "ann.zarr/obs/leiden/.zattrs",
+    "bytes": 43,
+    "sha256": "9e7c03cb6dbca72cf68922659a4103a83a4b115a6d39e0cd35bb3976bca0e10d"
+  },
+  {
+    "file": "ann.zarr/obs/leiden/0",
+    "bytes": 19,
+    "sha256": "eeeb2b15e7e06ba6c6ba9decac08af6ca3237b6fa1cd5913c749ab3207c2fa6c"
+  },
+  {
+    "file": "ann.zarr/obs/_index/.zarray",
+    "bytes": 361,
+    "sha256": "2583a568431523aa5d3119c783ac84f5c9b68b4afa4e56b4d73e095aa531ec59"
+  },
+  {
+    "file": "ann.zarr/obs/_index/0",
+    "bytes": 41,
+    "sha256": "08b8beba2a2ee5f8aee3f218afd3cefcf2f039133bc24d37c9516d354a075535"
+  },
+  {
+    "file": "ann.zarr/obs/__categories/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "ann.zarr/obs/__categories/leiden/.zarray",
+    "bytes": 361,
+    "sha256": "9ae4edc492240944635cd7ca9d3c94a97519e7172396901907e0ebab0e4c45e9"
+  },
+  {
+    "file": "ann.zarr/obs/__categories/leiden/.zattrs",
+    "bytes": 24,
+    "sha256": "2a9fb95bd3083373f30be1edd10d0473e71d4286f1d44bea83199b2b8aa55aaa"
+  },
+  {
+    "file": "ann.zarr/obs/__categories/leiden/0",
+    "bytes": 30,
+    "sha256": "f01145331bb72ad79d41e5c3611c91c5ad8a41f464adf2c95f4bdb75db941fa0"
+  },
+  {
+    "file": "ann.zarr/obsm/X_umap/.zarray",
+    "bytes": 331,
+    "sha256": "d935d7272fab698ab365b30a196656f9f552d2384e42a56f41999c178b7d3e16"
+  },
+  {
+    "file": "ann.zarr/obsm/X_umap/0.0",
+    "bytes": 40,
+    "sha256": "07cba57dc630eaffa9b3f84941d3652173279ca311029a7e65c0244ff2ecbd2f"
+  },
+  {
+    "file": "ann.zarr/var/_index/.zarray",
+    "bytes": 363,
+    "sha256": "4145dc4f0bb1daed737b818636eea83ad8e60a6d60e140ede8cf3c6218e8d334"
+  },
+  {
+    "file": "ann.zarr/var/_index/0",
+    "bytes": 110,
+    "sha256": "c13c608864ee78fbe0283a13469dff95274e07afcd1ab69747b1c15dc27dac21"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/.zattrs",
+    "bytes": 88,
+    "sha256": "3a4fa0d091760499d75d2c759aab4b3a6432774a1d36199cf23a58a4747419f0"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/points/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_image/.zattrs",
+    "bytes": 3305,
+    "sha256": "2b35520e393e2255314787c26dd1d99ffa43d229f7ea37f40db74b078f02f664"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_image/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/.zattrs",
+    "bytes": 4180,
+    "sha256": "766422649c37f7c911bfb06afc2d8662a2dd1d9cdb8d538c4b4b0c361243ada4"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_image/0/.zarray",
+    "bytes": 419,
+    "sha256": "51e1e3355309fcbca5c28270a4d33b9e1c13a290b87cca56f8eb88e523ac26ff"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_image/0/0/0/0",
+    "bytes": 178313,
+    "sha256": "b6b083093d88c6917c835605262ee79f27ecf273f6b234d66ac04337efb1feaf"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/0/.zarray",
+    "bytes": 419,
+    "sha256": "51e1e3355309fcbca5c28270a4d33b9e1c13a290b87cca56f8eb88e523ac26ff"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/1/.zarray",
+    "bytes": 415,
+    "sha256": "afe8a74a393f429100cde2c18d5a827f07e9961f6d1b318699bc9f881840365a"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/2/.zarray",
+    "bytes": 415,
+    "sha256": "dab51bff6426a2efddb89642774d3b81e51f33ad07da143b6e57c008c12aecdc"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/0/0/0/0",
+    "bytes": 178313,
+    "sha256": "b6b083093d88c6917c835605262ee79f27ecf273f6b234d66ac04337efb1feaf"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/1/0/0/0",
+    "bytes": 47587,
+    "sha256": "a55be7a169661fde4344cd61e70940fa866ec16dff040b9be12b108954f35beb"
+  },
+  {
+    "file": "blobs.sdata.zarr/images/blobs_multiscale_image/2/0/0/0",
+    "bytes": 12560,
+    "sha256": "38cf087a6b2b44459d604b75152d403eef1ad77b1dec389dfdac32bdca7a2c35"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_labels/.zattrs",
+    "bytes": 2217,
+    "sha256": "4889c2145d6ad03e99cd610b2c95b6cb1722d772cd6e00b22a54f6d23d91c2b3"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_labels/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/.zattrs",
+    "bytes": 3016,
+    "sha256": "f528b3de3107b177c80acdf14fd1ee3d471a4fc673da353349c414d16b38dd57"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_labels/0/.zarray",
+    "bytes": 393,
+    "sha256": "82b56880ccaaa16a9f8b9c249627fc5ef0884e3155e17dd7a037a2475d5d0960"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_labels/0/0/0",
+    "bytes": 1367,
+    "sha256": "cc4fcfc4f18f0ca9e49cb51857c2ad7f858c9d60cae3d77d7f8fe3184f0c3b17"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/0/.zarray",
+    "bytes": 393,
+    "sha256": "82b56880ccaaa16a9f8b9c249627fc5ef0884e3155e17dd7a037a2475d5d0960"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/1/.zarray",
+    "bytes": 389,
+    "sha256": "98754e7ed6242a6735af16bfd1f416cb0e54b02823355cff201e340245bdc2fa"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/2/.zarray",
+    "bytes": 389,
+    "sha256": "e51cfed90f97f046041aeda29fd7faca832b4b5e09048df2c78314b146fb2a38"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/0/0/0",
+    "bytes": 1367,
+    "sha256": "cc4fcfc4f18f0ca9e49cb51857c2ad7f858c9d60cae3d77d7f8fe3184f0c3b17"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/1/0/0",
+    "bytes": 593,
+    "sha256": "6fc0df702df509196eec0ab7b352166cf0e35438f8029a8cc44e47cae09b892b"
+  },
+  {
+    "file": "blobs.sdata.zarr/labels/blobs_multiscale_labels/2/0/0",
+    "bytes": 272,
+    "sha256": "bfb24f4d98c2cf386c088d0a54a60c5c06a93727d7def30553b65e88d395caf9"
+  },
+  {
+    "file": "blobs.sdata.zarr/points/blobs_points/.zattrs",
+    "bytes": 1188,
+    "sha256": "7879d094767bf5e4b50cd627a8c1e38155710201130d89a6b4c9d664f6a5dd90"
+  },
+  {
+    "file": "blobs.sdata.zarr/points/blobs_points/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/points/blobs_points/points.parquet/part.0.parquet",
+    "bytes": 3990,
+    "sha256": "9fc7e9de3e95c29f094934e8d979b159615de2487f1641720e0cb269d6cac942"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/.zattrs",
+    "bytes": 245,
+    "sha256": "b1236d65f4d7e2180dd0a594a6dd7e20abe8e846418555d77d9b2d98f7e7261c"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/.zattrs",
+    "bytes": 222,
+    "sha256": "b86815b69497de9a63dad6d5c77784979a7cb0ee3795e2ee677b593f073121d7"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/layers/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/layers/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/.zattrs",
+    "bytes": 170,
+    "sha256": "339cd38fa08bc7084da69d5a294a9b35a9365d825332a8d6528e3a53ac70228c"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obsm/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obsm/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obsp/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obsp/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/raw/.zarray",
+    "bytes": 207,
+    "sha256": "2d69dbf80835432d6ad17e4820a5ede7cab95556e6672b7b4b55e6ee15d58484"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/raw/.zattrs",
+    "bytes": 67,
+    "sha256": "4fbce4666d73a074a259a5850afbfabf2f0c3a52df3eb5c08dc454907a220b47"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/raw/0",
+    "bytes": 8,
+    "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/var/.zattrs",
+    "bytes": 122,
+    "sha256": "c88a94fc98e3412e4e5cb859a3321d3a7f0067fa810c3c24c5ad10141c5e2cfd"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/var/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/varm/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/varm/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/varp/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/varp/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/.zattrs",
+    "bytes": 121,
+    "sha256": "a6a97816f46d24a2cde3d28d5217008438457a806d4765a26098c374f89e95f1"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/instance_id/.zarray",
+    "bytes": 363,
+    "sha256": "e63a89567d63692a55b6cbca694fb33071fc57562a0c0ad84556d963d2e3a96e"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/instance_id/.zattrs",
+    "bytes": 68,
+    "sha256": "dd2b8848d80afc2e492b272456768fe8c048818443a2c7db6dcf8f5e11c26466"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/instance_id/0",
+    "bytes": 66,
+    "sha256": "310570b4f093ccab4acdfcb8759ce23c34a98e76462e2912141e9deb33ba1104"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/.zattrs",
+    "bytes": 97,
+    "sha256": "e8bc32961a43e7adc9b3a76260d9d6a99aa088ab59df570532242b33bed74c37"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/_index/.zarray",
+    "bytes": 419,
+    "sha256": "bf7483d7a0321708f77febd0a2c4fb95ab8daf1beabd54f4aa04d634b4627a64"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/_index/.zattrs",
+    "bytes": 75,
+    "sha256": "e4e6b11236bb4c1600c81e40bccfc535604865b5c626e5f313894ebda0403004"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/_index/0",
+    "bytes": 159,
+    "sha256": "7ecca840ded80e8f67a01c6d18939b8f16b3f968e03b7ad9c87f585c0d14ef8a"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/categories/.zarray",
+    "bytes": 417,
+    "sha256": "969dea335010ce771059a0c3e1853e0e1df32308c795aa61ebbecf6d4531bf1c"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/categories/.zattrs",
+    "bytes": 75,
+    "sha256": "e4e6b11236bb4c1600c81e40bccfc535604865b5c626e5f313894ebda0403004"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/categories/0",
+    "bytes": 36,
+    "sha256": "c2383bc10d61c5a33d44a5f2948ea4dd824da4bc6b796a8fdfece9de8d6cb988"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/codes/.zarray",
+    "bytes": 363,
+    "sha256": "4de4142aac3d649f70370233a1ef3d28f32f53d6a42b6281cfa6fb50f7097148"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/codes/.zattrs",
+    "bytes": 68,
+    "sha256": "dd2b8848d80afc2e492b272456768fe8c048818443a2c7db6dcf8f5e11c26466"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/obs/region/codes/0",
+    "bytes": 42,
+    "sha256": "0e46ce51f562e4b9d7cbbcee43dcc1fe819a578037b424393ac943c043f3fa8a"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/instance_key/.zarray",
+    "bytes": 207,
+    "sha256": "926eeed7ee12c3f2bf6f3ac1375091a585583aac1cc8265c5e282459a70d7f3e"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/instance_key/.zattrs",
+    "bytes": 69,
+    "sha256": "a06b3da84e5b868268cc9d6d51945de740c7fadef3e9845f075d6b9575e013b9"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/instance_key/0",
+    "bytes": 44,
+    "sha256": "6915a80417cbf332e5c1ba031e12cf52756497e737c8bb20f7f521973a29a382"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region/.zarray",
+    "bytes": 207,
+    "sha256": "410039a14a6c2b62900670e1820fbfc6387dca1c594deb33b20a76b5f927f26b"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region/.zattrs",
+    "bytes": 69,
+    "sha256": "a06b3da84e5b868268cc9d6d51945de740c7fadef3e9845f075d6b9575e013b9"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region/0",
+    "bytes": 48,
+    "sha256": "716abe2e0ffe6a4c6eec5dddd93f25f93c919b62506637a4b8734c06fd0c6286"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region_key/.zarray",
+    "bytes": 206,
+    "sha256": "cc97620e240d2a9f967ef387a9273bb9d9f7bb99848b063ad9eac5e449376129"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region_key/.zattrs",
+    "bytes": 69,
+    "sha256": "a06b3da84e5b868268cc9d6d51945de740c7fadef3e9845f075d6b9575e013b9"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/uns/spatialdata_attrs/region_key/0",
+    "bytes": 24,
+    "sha256": "6a295b27e8289e77589a3f7f75c4b70514a48224664913647e05e8f48b811494"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/var/_index/.zarray",
+    "bytes": 417,
+    "sha256": "87285e6957ba0119883f51558f1a7036a7235c7e9d2a45998e54b5f8421b00cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/var/_index/.zattrs",
+    "bytes": 75,
+    "sha256": "e4e6b11236bb4c1600c81e40bccfc535604865b5c626e5f313894ebda0403004"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/var/_index/0",
+    "bytes": 71,
+    "sha256": "583adba2819dc9921f0cd15bc588835de9b19aaf5a5349ac2fd39f7d67e5df5f"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/data/.zarray",
+    "bytes": 365,
+    "sha256": "2b9d51a8a9128a4a4a466b1ef4436bf347088450d70baaa89d2d4975a7075459"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/data/0",
+    "bytes": 608,
+    "sha256": "d2ad09a14062eff416e4111fb0ad1bfb14e870226ec2770a0c2d8c361f827b30"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/indices/.zarray",
+    "bytes": 363,
+    "sha256": "0d58482154b779653903708e3f493a56dc0620e17fc6f44ae0b48311de5671cb"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/indices/0",
+    "bytes": 44,
+    "sha256": "7d278752ff6749da66094bed23491a28a35a18c0f90cacd93d976940b9003232"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/indptr/.zarray",
+    "bytes": 363,
+    "sha256": "a3134378c809ac0bddd441cd27ca8eeddaf67df568eefe83bc98e0cc6926b49b"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table/X/indptr/0",
+    "bytes": 124,
+    "sha256": "9f0b8f89f5e1386a8975f352880e04e4325bfed58b03e2136eab9443de66e44d"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/layers/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/layers/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obs/.zattrs",
+    "bytes": 122,
+    "sha256": "c88a94fc98e3412e4e5cb859a3321d3a7f0067fa810c3c24c5ad10141c5e2cfd"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obs/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obsm/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obsm/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obsp/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obsp/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/raw/.zarray",
+    "bytes": 207,
+    "sha256": "2d69dbf80835432d6ad17e4820a5ede7cab95556e6672b7b4b55e6ee15d58484"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/raw/.zattrs",
+    "bytes": 67,
+    "sha256": "4fbce4666d73a074a259a5850afbfabf2f0c3a52df3eb5c08dc454907a220b47"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/raw/0",
+    "bytes": 8,
+    "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/uns/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/uns/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/var/.zattrs",
+    "bytes": 122,
+    "sha256": "c88a94fc98e3412e4e5cb859a3321d3a7f0067fa810c3c24c5ad10141c5e2cfd"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/var/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/varm/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/varm/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/varp/.zattrs",
+    "bytes": 67,
+    "sha256": "e45c04f03b8c49b52f14c5e3aecae01e5dd184bfe12f06d25ff4b5872c85a633"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/varp/.zgroup",
+    "bytes": 26,
+    "sha256": "b2054c595ad8f19e9ca450f183219d8b9d99e0a03387ce9fccde6940539f97cc"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obs/_index/.zarray",
+    "bytes": 417,
+    "sha256": "5ef59631a1fd8c6d3afd70231036e5d940a550635e5c457c288e8af4401a2c63"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/obs/_index/.zattrs",
+    "bytes": 75,
+    "sha256": "e4e6b11236bb4c1600c81e40bccfc535604865b5c626e5f313894ebda0403004"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/var/_index/.zarray",
+    "bytes": 417,
+    "sha256": "ff0be16409bc9154130ca373834d0ae2ed7fe7be681e7df2a6f02e7ffd271cd9"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/var/_index/.zattrs",
+    "bytes": 75,
+    "sha256": "e4e6b11236bb4c1600c81e40bccfc535604865b5c626e5f313894ebda0403004"
+  },
+  {
+    "file": "blobs.sdata.zarr/tables/table_points/var/_index/0",
+    "bytes": 40,
+    "sha256": "43b3a02a67ce3897ec0cdd312de8a489f8ee10398abc692de4f6fadabeffe030"
+  },
+  {
+    "file": "mu.zarr/mod/.zattrs",
+    "bytes": 58,
+    "sha256": "edf643fbda246935f5823e2abd47e8600893aa817a9720e9b133b10b1250b9fc"
+  },
+  {
+    "file": "mu.zarr/mod/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/obs/.zattrs",
+    "bytes": 139,
+    "sha256": "1e055aa7deff9f825f9a344c0171b5603ee045c27257bb5de772f3fda34b9d9f"
+  },
+  {
+    "file": "mu.zarr/obs/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/obsm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/obsm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/obsmap/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/obsmap/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/obsp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/obsp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/uns/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/uns/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/var/.zattrs",
+    "bytes": 117,
+    "sha256": "698f9107af2f4a12fe8fb7c7e6f013dff69bb388a2b39304c86a70f332a0c637"
+  },
+  {
+    "file": "mu.zarr/var/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/varm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/varm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/varmap/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/varmap/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/varp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/varp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/.zattrs",
+    "bytes": 124,
+    "sha256": "d1adef1f0fa37e9514462b209c1a9715e7e62ae00c9a64687d9c609b05fe2409"
+  },
+  {
+    "file": "mu.zarr/mod/atac/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/.zattrs",
+    "bytes": 124,
+    "sha256": "d1adef1f0fa37e9514462b209c1a9715e7e62ae00c9a64687d9c609b05fe2409"
+  },
+  {
+    "file": "mu.zarr/mod/rna/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/layers/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/layers/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/.zattrs",
+    "bytes": 139,
+    "sha256": "1e055aa7deff9f825f9a344c0171b5603ee045c27257bb5de772f3fda34b9d9f"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/uns/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/uns/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/var/.zattrs",
+    "bytes": 117,
+    "sha256": "698f9107af2f4a12fe8fb7c7e6f013dff69bb388a2b39304c86a70f332a0c637"
+  },
+  {
+    "file": "mu.zarr/mod/atac/var/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/varm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/varm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/varp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/atac/varp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/X/.zarray",
+    "bytes": 335,
+    "sha256": "7f5d4f394b97fcb8571ad19a43a42bf846a019cfcb467cb0c82390618a6c1eed"
+  },
+  {
+    "file": "mu.zarr/mod/atac/X/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/atac/X/0.0",
+    "bytes": 117,
+    "sha256": "98df238bbbe08f1e115648c024744f228c27e2d4425704da9b9382ef23ae5104"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/.zattrs",
+    "bytes": 93,
+    "sha256": "d685125efaa66adadc05b85896cddbdf828e514cbfd3b81aacdb6c5c29dc3e0c"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/_index/.zarray",
+    "bytes": 361,
+    "sha256": "f411b132db5ee13b85e44d9f5bfd80ab614d7e9137fedce602960ce45f5b457d"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/_index/0",
+    "bytes": 48,
+    "sha256": "ba3e21d854334a36d0776a7c45743c883270d833d0eb9d7f521576621eac0a37"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/categories/.zarray",
+    "bytes": 361,
+    "sha256": "9ae4edc492240944635cd7ca9d3c94a97519e7172396901907e0ebab0e4c45e9"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/categories/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/categories/0",
+    "bytes": 30,
+    "sha256": "f01145331bb72ad79d41e5c3611c91c5ad8a41f464adf2c95f4bdb75db941fa0"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/codes/.zarray",
+    "bytes": 309,
+    "sha256": "fff448d1c3e305459f9b8a23be669d0bb87bc5ed7273647917ceb6233c4a6cb2"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/codes/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obs/leiden/codes/0",
+    "bytes": 20,
+    "sha256": "639841b6249f494d8072adf99507c7c96c4fee7ab91de66ee4ee76d884174f5d"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsm/X_lsi/.zarray",
+    "bytes": 331,
+    "sha256": "63c70cc3a66e65c0fa214f32a541ec0df8fc3bd218b80a5edd8baf8cbaa48190"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsm/X_lsi/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/atac/obsm/X_lsi/0.0",
+    "bytes": 48,
+    "sha256": "702aa904c366f0cbb859bbe88098c7775d4b8aeb7702c1842b1fa0bc5ef12308"
+  },
+  {
+    "file": "mu.zarr/mod/atac/var/_index/.zarray",
+    "bytes": 363,
+    "sha256": "4145dc4f0bb1daed737b818636eea83ad8e60a6d60e140ede8cf3c6218e8d334"
+  },
+  {
+    "file": "mu.zarr/mod/atac/var/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/atac/var/_index/0",
+    "bytes": 110,
+    "sha256": "dc2a9dc9cf4bc5a50084a32ee7c8b5a56483f9aa6c3234037561f75472e954f7"
+  },
+  {
+    "file": "mu.zarr/mod/rna/layers/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/layers/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/.zattrs",
+    "bytes": 139,
+    "sha256": "1e055aa7deff9f825f9a344c0171b5603ee045c27257bb5de772f3fda34b9d9f"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/uns/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/uns/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/var/.zattrs",
+    "bytes": 117,
+    "sha256": "698f9107af2f4a12fe8fb7c7e6f013dff69bb388a2b39304c86a70f332a0c637"
+  },
+  {
+    "file": "mu.zarr/mod/rna/var/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/varm/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/varm/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/varp/.zattrs",
+    "bytes": 64,
+    "sha256": "0322df6b91abed0366b534e8cedf7d3d9a274aa48ce72677bf3f65f0aefa3acd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/varp/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/X/.zarray",
+    "bytes": 335,
+    "sha256": "7f5d4f394b97fcb8571ad19a43a42bf846a019cfcb467cb0c82390618a6c1eed"
+  },
+  {
+    "file": "mu.zarr/mod/rna/X/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/rna/X/0.0",
+    "bytes": 117,
+    "sha256": "98df238bbbe08f1e115648c024744f228c27e2d4425704da9b9382ef23ae5104"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/.zattrs",
+    "bytes": 93,
+    "sha256": "d685125efaa66adadc05b85896cddbdf828e514cbfd3b81aacdb6c5c29dc3e0c"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/_index/.zarray",
+    "bytes": 361,
+    "sha256": "f411b132db5ee13b85e44d9f5bfd80ab614d7e9137fedce602960ce45f5b457d"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/_index/0",
+    "bytes": 48,
+    "sha256": "8057fb8d99de004fe7058237efe8149546021baca8fbbe7cc76e399e05949295"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/categories/.zarray",
+    "bytes": 361,
+    "sha256": "9ae4edc492240944635cd7ca9d3c94a97519e7172396901907e0ebab0e4c45e9"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/categories/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/categories/0",
+    "bytes": 30,
+    "sha256": "f01145331bb72ad79d41e5c3611c91c5ad8a41f464adf2c95f4bdb75db941fa0"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/codes/.zarray",
+    "bytes": 309,
+    "sha256": "fff448d1c3e305459f9b8a23be669d0bb87bc5ed7273647917ceb6233c4a6cb2"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/codes/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obs/leiden/codes/0",
+    "bytes": 20,
+    "sha256": "8b385231855ae1ca4ca643a8fce5696ee75edcca9c8f14219c0714e9b13f1bcd"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsm/X_umap/.zarray",
+    "bytes": 331,
+    "sha256": "63c70cc3a66e65c0fa214f32a541ec0df8fc3bd218b80a5edd8baf8cbaa48190"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsm/X_umap/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/mod/rna/obsm/X_umap/0.0",
+    "bytes": 48,
+    "sha256": "ad398a784a4d28d5060370ab1bcd1a0d93172c53915a9e76d483ecc0e8bcc7e8"
+  },
+  {
+    "file": "mu.zarr/mod/rna/var/_index/.zarray",
+    "bytes": 363,
+    "sha256": "4145dc4f0bb1daed737b818636eea83ad8e60a6d60e140ede8cf3c6218e8d334"
+  },
+  {
+    "file": "mu.zarr/mod/rna/var/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/mod/rna/var/_index/0",
+    "bytes": 110,
+    "sha256": "c13c608864ee78fbe0283a13469dff95274e07afcd1ab69747b1c15dc27dac21"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/.zattrs",
+    "bytes": 93,
+    "sha256": "d685125efaa66adadc05b85896cddbdf828e514cbfd3b81aacdb6c5c29dc3e0c"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/.zgroup",
+    "bytes": 24,
+    "sha256": "2383746e67b4bcc2762b3f100f06c3fa2d5f149ab5a8e5da5d33521464a01959"
+  },
+  {
+    "file": "mu.zarr/obs/_index/.zarray",
+    "bytes": 361,
+    "sha256": "b982c369e547687d3cdf7f6172e54f0f6d4444bc8ff55a910ad2219c6a4b0acc"
+  },
+  {
+    "file": "mu.zarr/obs/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/obs/_index/0",
+    "bytes": 55,
+    "sha256": "ea1f56c73f0204c1c353ef489d5473f48b2bee66396ea38bf7eabc20a3bdb5eb"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/categories/.zarray",
+    "bytes": 361,
+    "sha256": "2583a568431523aa5d3119c783ac84f5c9b68b4afa4e56b4d73e095aa531ec59"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/categories/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/categories/0",
+    "bytes": 35,
+    "sha256": "e6e302cc7e01455a73edbce8245e6bc5390e9a562c86d9816e2de30927c350d0"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/codes/.zarray",
+    "bytes": 309,
+    "sha256": "e8b8f6f2f3a351c09407e8a2fa47de19b923f2590a0b8856549d9ad49754eaa9"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/codes/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/obs/leiden/codes/0",
+    "bytes": 21,
+    "sha256": "62a967dd9ed393e539d51246d52c0251933b32a15b726b75c2dc5f613060ef0c"
+  },
+  {
+    "file": "mu.zarr/obsm/X_mofa/.zarray",
+    "bytes": 331,
+    "sha256": "acc5bd8d689d5ea2586e2702b4bb001447ab5051e1782b518f593eba15e3628f"
+  },
+  {
+    "file": "mu.zarr/obsm/X_mofa/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/obsm/X_mofa/0.0",
+    "bytes": 56,
+    "sha256": "c1b3b9aef0d5dbdc759cb92640d86994cad40d4e6a8b621d0e4dc9f16eb33391"
+  },
+  {
+    "file": "mu.zarr/obsmap/atac/.zarray",
+    "bytes": 309,
+    "sha256": "0717c01a4e375b070de583e69ced249ac33b7f3423910aab75eede4cfd141bea"
+  },
+  {
+    "file": "mu.zarr/obsmap/atac/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/obsmap/atac/0",
+    "bytes": 36,
+    "sha256": "1b431594061f6223a1de62f843941307a8e2a9e732a330da3e595294aaa76685"
+  },
+  {
+    "file": "mu.zarr/obsmap/rna/.zarray",
+    "bytes": 309,
+    "sha256": "0717c01a4e375b070de583e69ced249ac33b7f3423910aab75eede4cfd141bea"
+  },
+  {
+    "file": "mu.zarr/obsmap/rna/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/obsmap/rna/0",
+    "bytes": 36,
+    "sha256": "322bd34211b2a32729f7e06468f890305425d41d212e8580c0ca2f2f454c69a0"
+  },
+  {
+    "file": "mu.zarr/var/_index/.zarray",
+    "bytes": 363,
+    "sha256": "195c200023007e8c00f5d7f0d2f5a9f5653b356831981c24b36786227cc497ae"
+  },
+  {
+    "file": "mu.zarr/var/_index/.zattrs",
+    "bytes": 72,
+    "sha256": "e742ffa0cc1702755c79af2411c3c7a92af81651ef1a008adada544e5f31b0cb"
+  },
+  {
+    "file": "mu.zarr/var/_index/0",
+    "bytes": 199,
+    "sha256": "71314bb3ba6b952258718b7b01266cd8c1513ac0dd07f86c6f5b61eb75176924"
+  },
+  {
+    "file": "mu.zarr/varm/atac/.zarray",
+    "bytes": 315,
+    "sha256": "84e40452a2077a850e86cd7ebaf11d1c51fe104965a930c94da6b7e732e0619b"
+  },
+  {
+    "file": "mu.zarr/varm/atac/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/varm/atac/0",
+    "bytes": 46,
+    "sha256": "a05898aa2096706b28154bbe8494a7121d59faeb0ab37eeddcc1cf2f9b1fa054"
+  },
+  {
+    "file": "mu.zarr/varm/rna/.zarray",
+    "bytes": 315,
+    "sha256": "84e40452a2077a850e86cd7ebaf11d1c51fe104965a930c94da6b7e732e0619b"
+  },
+  {
+    "file": "mu.zarr/varm/rna/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/varm/rna/0",
+    "bytes": 46,
+    "sha256": "db219a35394eab8a0ff882a3fa0c95fa6f9e6ad1cbfc59d8fb1f0127f0cbdd55"
+  },
+  {
+    "file": "mu.zarr/varmap/atac/.zarray",
+    "bytes": 311,
+    "sha256": "537382db00ec23473e6b04c6b7cf3f3d12c5b4a63cd1ace8f643f281e4616e10"
+  },
+  {
+    "file": "mu.zarr/varmap/atac/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/varmap/atac/0",
+    "bytes": 136,
+    "sha256": "b4cb253e9ba979b5d873ed294f2fa223c2abfd163c847eaa5a948e81a513ffdd"
+  },
+  {
+    "file": "mu.zarr/varmap/rna/.zarray",
+    "bytes": 311,
+    "sha256": "537382db00ec23473e6b04c6b7cf3f3d12c5b4a63cd1ace8f643f281e4616e10"
+  },
+  {
+    "file": "mu.zarr/varmap/rna/.zattrs",
+    "bytes": 65,
+    "sha256": "458b39608289d1597660a7287dfd6c2143214dcc5a4df85b44bc54ae1006525c"
+  },
+  {
+    "file": "mu.zarr/varmap/rna/0",
+    "bytes": 136,
+    "sha256": "2df10282a280ce9998fb5b35a4bbbe9ad7214cbc0c1c00166652d2a072e047fc"
+  },
+  {
+    "file": "test.ome.zarr/0/.zarray",
+    "bytes": 198,
+    "sha256": "e8919889a2bf78f79cb6edddc4667ed3a8f3f3942218349e4db3b050d4a17802"
+  },
+  {
+    "file": "test.ome.zarr/0/.zattrs",
+    "bytes": 2,
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  {
+    "file": "test.ome.zarr/0/0.0",
+    "bytes": 4096,
+    "sha256": "48ac8efb67e1f864ddd6e2eb3dbff9fc813b41ffddd54805f28f585f532ee018"
+  }
+]

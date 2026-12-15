@@ -1,0 +1,21 @@
+.footer {
+  border-top: 1px solid #f1f1f1;
+  background: #fdfdfd;
+  color: var(--paper-ink-2);
+}
+
+.footerInner {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 24px clamp(28px, 4vw, 72px);
+  font-size: 12px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+@media screen and (max-width: 1100px) {
+  .footerInner {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+}

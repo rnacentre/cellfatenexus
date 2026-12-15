@@ -1,0 +1,54 @@
+{
+  "omero": {
+    "channels": [
+      {
+        "active": true,
+        "label": "Signal",
+        "color": "FFFFFF",
+        "window": {
+          "start": 0,
+          "end": 255,
+          "min": 0,
+          "max": 255
+        }
+      }
+    ],
+    "rdefs": {
+      "defaultT": 0,
+      "defaultZ": 0,
+      "model": "greyscale"
+    }
+  },
+  "multiscales": [
+    {
+      "name": "Validation image",
+      "version": "0.4",
+      "axes": [
+        {
+          "name": "y",
+          "type": "space",
+          "unit": "micrometer"
+        },
+        {
+          "name": "x",
+          "type": "space",
+          "unit": "micrometer"
+        }
+      ],
+      "datasets": [
+        {
+          "path": "0",
+          "coordinateTransformations": [
+            {
+              "type": "scale",
+              "scale": [
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

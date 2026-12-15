@@ -55,22 +55,19 @@ const captainCode: Extract<Entity,{type:'repository'}>={
   deliveryStatus:'public-repository',status:'verified',verifiedAt:code.verifiedAt,reason:null,sourceRefs:['https://api.github.com/repos/iamjiboya/CAPTAIN','https://doi.org/10.1038/s41467-026-72882-y'],
 };
 type Scene=Extract<Entity,{type:'scene'}>;
-export const platformUrl='https://visual-simulation-platform.app.bio-it.tech/';
-export const platformStatus=audit.platform.status;
-const scene=(id:string,en:string,zh:string,d:Domain,summary:ReturnType<typeof t>,requiredData:ReturnType<typeof t>,mode:Scene['mode'],evidenceLevel:Scene['evidenceLevel'],entryUrl:string|null=null):Scene=>({
-  ...base('scene.'+id,en,zh,d,summary.en,summary.zh), type:'scene',mode,evidenceLevel,entryUrl,requiredData,
-  provenance:entryUrl?t('External platform · homepage checked by HTTPS GET','既有平台 · HTTPS GET 核验首页'):t('Local evidence registry','本地证据注册表'),
-  ...(entryUrl?{status:(platformStatus===200?'verified':'unavailable') as Scene['status'],verifiedAt:audit.platform.verifiedAt,reason:'Deep links and embedding policy are unverified.',sourceRefs:[platformUrl,brief]}:{})
+const scene=(id:string,en:string,zh:string,d:Domain,summary:ReturnType<typeof t>,requiredData:ReturnType<typeof t>,mode:Scene['mode'],evidenceLevel:Scene['evidenceLevel']):Scene=>({
+  ...base('scene.'+id,en,zh,d,summary.en,summary.zh), type:'scene',mode,evidenceLevel,entryUrl:null,requiredData,
+  provenance:t('Local evidence registry','本地证据注册表'),
 });
 const scenes=[
   scene('cell-state','Cell State','细胞状态','state',t('Inspect how state categories relate in a schematic landscape.','在概念景观中查看状态类别的关系。'),t('Released UMAP coordinates and expression needed for measured view','实测视图需要已公开 UMAP 坐标与表达'), 'illustrative','illustrative'),
   scene('development','Developmental Dynamics','发育动态','population',t('Review the reported scope of the E8–E19 hematopoietic reference.','查看 E8–E19 造血参照的报告范围。'),t('23 verified sample timestamps and cell-type counts','23 个核验采样时间点及类型计数'),'static-preview','observed'),
   scene('regulation','Regulatory Evidence','调控证据','regulation',t('Inspect a schematic transcription factor, regulatory element and target gene relationship.','查看转录因子、调控元件与靶基因的概念关系。'),t('Released candidate edges with scores and cell-type provenance','已公开的带得分和类型来源的候选边'),'illustrative','illustrative'),
   scene('population','Population Mixture','群体组成','population',t('Change synthetic component proportions and inspect the predicted mixture.','调整合成组分比例并查看混合表达。'),t('Built-in deterministic synthetic fixture','内置确定性合成样例'),'illustrative','simulated'),
-  scene('spatial','Spatial Transcriptomics','空间转录组','spatial',t('Open the existing visualization platform independently, when available.','既有可视化平台可用时可独立打开。'),t('Verified deep link and released spatial layers','经核验的深链接和公开空间图层'),'unavailable','reconstructed',platformUrl),
+  scene('spatial','Spatial Transcriptomics','空间转录组','spatial',t('Explore the integrated viewer with bundled data while measured spatial layers await verification.','可用内置数据体验查看器，实测空间图层仍待核验。'),t('Verified deep link and released spatial layers','经核验的深链接和公开空间图层'),'interactive-view','illustrative'),
   scene('perturbation','Perturbation Replay','扰动结果回放','spatial',t('Reserve a playback for the published computational result after source review.','已计算结果的发布来源核验后可用于回放。'),t('Approved precomputed result and provenance','经批准的预计算结果及来源'),'unavailable','predicted'),
   scene('phenotype','Phenotype Attribution','表型归因','phenotype',t('Read the reported benchmark values and their evaluation settings.','查看报告性能指标与评价条件。'),t('Released ROC and attribution arrays for interactive exploration','交互探索需要公开 ROC 与归因数据'),'static-preview','predicted'),
-  scene('imaging','3D Imaging','三维影像','spatial',t('Check the existing platform for authenticated imaging entry when service resumes.','服务恢复后核验既有平台的影像入口。'),t('Verified dataset link, registered image layers and licensed screenshot','已核验的数据入口、配准图层及合规预览'),'unavailable','observed',platformUrl),
+  scene('imaging','3D Imaging','三维影像','spatial',t('Open the built-in microscopy sample while the research imaging dataset awaits verification.','可打开内置显微影像样例，科研影像数据仍待核验。'),t('Verified dataset link, registered image layers and licensed screenshot','已核验的数据入口、配准图层及合规预览'),'interactive-view','illustrative'),
   scene('protein-prediction','Protein Prediction','蛋白预测','state',t('Review CAPTAIN inputs, outputs and associated reference data.','查看 CAPTAIN 输入、输出与关联参照数据。'),t('Approved precomputed prediction slice','经批准的预计算预测切片'),'static-preview','predicted'),
 ];
 const evidence:Extract<Entity,{type:'evidence'}>[]=[

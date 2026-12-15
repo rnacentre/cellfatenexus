@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { usePreferences } from '../app/context';
 import { DomainMap } from './DomainMap';
-import { phenotypes, platformStatus } from '../registry/data';
+import { phenotypes } from '../registry/data';
 import type { Entity } from '../registry/schema';
 
 function Regulation() {
@@ -62,6 +63,9 @@ export default function SceneViews({item}:{item:Extract<Entity,{type:'scene'}>})
   if (item.id==='scene.population') return <Mixture/>;
   if (item.id==='scene.phenotype') return <div className="panel visual-demo"><h2>{say('Reported benchmarks','报告基准')}</h2><p>{say('Source: implementation brief §6. Original report and evaluation artifacts pending.','来源为实施说明 §6，原报告与评估产物待核验。')}</p>{phenotypes.map(m=><div className="score-line" key={m.label.en}><span>{m.label[lang]}<small>{m.scope[lang]}</small></span><strong>{m.value?.toFixed(m.value===.60?2:3)}</strong></div>)}</div>;
   if (item.id==='scene.development') return <div className="panel visual-demo"><h2>E8–E19 · {say('Hematopoietic sub-atlas','造血子图谱')}</h2><p>{say('Reported coverage includes 23 timepoints, 24 types and 78 subtypes. Actual sample timestamps and counts are required for playback.','报告覆盖 23 个时间点、24 个类型和 78 个亚型。回放需要实际采样时点与计数。')}</p></div>;
-  if (item.entryUrl) return <div className="panel visual-demo"><h2>{say('Independent platform','独立可视化平台')}</h2><p role="status">{say('Last homepage check:','最近首页检查：')} {platformStatus===null?say('Unreachable','无法访问'):'HTTP '+platformStatus}. {say('Use related methods and the local schematic as the fallback.','可查看相关方法和本地概念场景。')}</p><a className="primary-button" href={item.entryUrl} target="_blank" rel="noreferrer">{say('Open external site','打开外部站点')}</a></div>;
+  if (item.id==='scene.spatial'||item.id==='scene.imaging') {
+    const sample = item.id==='scene.spatial' ? 'dual' : 'ome';
+    return <div className="panel visual-demo"><h2>{say('Try the built-in viewer','试用内置查看器')}</h2><p>{say('The bundled data shows how to use the viewer. The research dataset for this scene still needs verification.','内置数据用于演示查看器。本场景对应的科研数据仍待核验。')}</p><Link className="primary-button" to={'/visualization?sample='+sample}>{say('Open bundled visualization','打开内置可视化')}</Link></div>;
+  }
   return null;
 }
