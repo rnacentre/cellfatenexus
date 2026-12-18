@@ -93,6 +93,36 @@ test('deposit summary, keyboard search and theme',async({page})=>{
   await page.getByRole('button',{name:'Toggle theme'}).click();
   await expect(page.locator('html')).toHaveAttribute('data-theme','light');
 });
+test('software deposits list the eight BioCode records and work on mobile',async({page})=>{
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('./');
+  await page.getByRole('link',{name:'查看软件汇交',exact:true}).click();
+  await expect(page).toHaveURL(/#\/software-deposits$/);
+  await expect(page.getByRole('heading',{name:'软件汇交'})).toBeVisible();
+  await expect(page.getByRole('link',{name:/仿真可视化平台.*BT008178/})).toBeVisible();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
+  await page.reload();
+  await page.getByRole('button',{name:'Switch to English'}).click();
+  await expect(page.getByRole('heading',{name:'Software Deposits'})).toBeVisible();
+  const list = page.getByRole('list',{name:'BioCode software records'});
+  await expect(list.getByRole('link')).toHaveCount(8);
+  for(const [name,accession,id] of [
+    ['SCCAF-D','BT008168','BT008168'],
+    ['scTFBridge','BT008205','8205'],
+    ['CAPTAIN','BT008174','BT008174'],
+    ['SuperSCC','BT008208','BT008208'],
+    ['Polyomino','BT008181','BT008181'],
+    ['SpaGDA','BT008171','BT008171'],
+    ['VSP','BT008178','8178'],
+    ['scPhase','BT008207','BT008207'],
+  ]) {
+    const link = list.getByRole('link',{name:`${name} ${accession}`,exact:true});
+    await expect(link).toHaveAttribute('href',`https://ngdc.cncb.ac.cn/biocode/tool/${id}`);
+  }
+  await page.goto('./#/software');
+  await page.getByRole('link',{name:'View BioCode software records'}).click();
+  await expect(page.getByRole('heading',{name:'Software Deposits'})).toBeVisible();
+});
 test('navigation, filtering and synthetic controls',async({page})=>{
   await english(page);
   await page.getByRole('navigation').getByRole('link',{name:'Data Atlas'}).click();

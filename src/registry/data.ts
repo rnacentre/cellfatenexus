@@ -72,7 +72,7 @@ const scenes=[
 ];
 const evidence:Extract<Entity,{type:'evidence'}>[]=[
   {...base('evidence.data-deposit','Data submission','数据资源汇交','state','Deposit reported complete by the project owner. Receipt pending import.','项目方确认数据汇交已完成，凭证待导入。'),type:'evidence',status:'pending',authority:t('National Genomics Data Center · name to verify against receipt','国家生物信息中心（以凭证正式名称为准）'),submissionId:null,submittedAt:null,receiptStatus:'reported-complete',publicSummary:t('Completion is user-reported. The accession and acceptance date await the original receipt.','完成状态由用户确认，汇交编号和接收日期待原始凭证核验。')},
-  {...base('evidence.code-delivery','BioC code delivery','BioC 软件交付','spatial','Delivery record and platform identity pending.','交付记录与平台身份待核验。'),type:'evidence',status:'pending',authority:t('BioC · official platform name pending','BioC（平台正式名称待核实）'),submissionId:null,submittedAt:null,receiptStatus:'unconfirmed',publicSummary:t('Repository availability and formal submission are recorded separately.','公开代码可用性与正式汇交状态分别记录。')},
+  {...base('evidence.code-delivery','BioCode software records','BioCode 软件记录','spatial','Software records are available in the project’s BioCode directory.','项目的软件登记记录可在 BioCode 目录中查看。'),type:'evidence',status:'pending',authority:t('BioCode · National Genomics Data Center','国家生物信息中心 BioCode'),submissionId:null,submittedAt:null,receiptStatus:'unconfirmed',publicSummary:t('The BioCode directory links to the individual software records.','BioCode 目录提供各软件的登记记录入口。')},
 ];
 const relations=[
   ...methods.map(({id})=>({from:id,to:id.replace('method.','publication.'),type:'describedBy'})),

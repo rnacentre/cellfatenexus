@@ -1,8 +1,9 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import { Link, NavLink, Route, Routes, useLocation, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowUpRight, Atom, BookOpen, Box, CircuitBoard, Database, FileCheck2, Globe2, LayoutGrid, Maximize, Menu, Minimize, Moon, ScanLine, Search, Sun, X } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, Atom, BookOpen, Box, CircuitBoard, Database, FileArchive, FileCheck2, Globe2, LayoutGrid, Maximize, Menu, Minimize, Moon, ScanLine, Search, Sun, X } from 'lucide-react';
 import { Preferences, usePreferences } from './context';
 import { DomainMap, info, SummaryMetrics } from '../features/DomainMap';
+import { SoftwareDeposits, softwareDepositsPath } from '../features/SoftwareDeposits';
 import { all, find, label, registry, related } from '../registry/data';
 import type { Entity, Language } from '../registry/schema';
 
@@ -15,6 +16,7 @@ const nav = [
   {path:'/studio',icon:Box,en:'Simulation Studio',zh:'仿真工作室',type:'scene',detailEn:'Local scenes and visual exploration',detailZh:'本地场景与可视化'},
   {path:'/visualization',icon:ScanLine,en:'Visualization',zh:'可视化平台',detailEn:'Interactive datasets and config editor',detailZh:'交互数据与配置编辑器'},
   {path:'/software',icon:Atom,en:'Software Hub',zh:'软件中心',type:'repository',detailEn:'Code, releases and licenses',detailZh:'代码、版本与许可'},
+  {path:softwareDepositsPath,icon:FileArchive,en:'Software Deposits',zh:'软件汇交',detailEn:'NGDC BioCode records',detailZh:'国家生物信息中心 BioCode 记录'},
   {path:'/publications',icon:BookOpen,en:'Publications',zh:'论文成果',type:'publication',detailEn:'Research bibliography',detailZh:'科研论文目录'},
   {path:'/deliverables',icon:FileCheck2,en:'Deliverables',zh:'成果汇交',type:'evidence',detailEn:'Submission and acceptance evidence',detailZh:'交付与验收状态'},
 ] as const;
@@ -24,14 +26,19 @@ function Overview() {
   const {say}=usePreferences();
   return <>
     <header className="intro overview-intro">
-      <div>
+      <div className="overview-copy">
         <div className="eyebrow"><span className="tiny-dot"/>{say('CELL FATE · SCIENTIFIC EXPLORATION','CELL FATE · 科研探索')}</div>
         <h1>{say('Cell Fate Simulation & Dynamics','细胞命运决定计算模拟与仿真平台')}</h1>
         <p>{say('Explore how multi-modal observations describe cell states, explain regulation, quantify populations, map space and relate to phenotype.','从多模态观测出发，描述细胞状态、解释候选调控、量化群体变化、定位空间并关联表型。')}</p>
       </div>
-      <Link className="primary-button" to="/visualization">
-        {say('Open visualization platform','打开可视化平台')}
-      </Link>
+      <div className="overview-actions">
+        <Link className="primary-button" to="/visualization">
+          {say('Open visualization platform','打开可视化平台')}
+        </Link>
+        <Link className="icon-text overview-deposits" to={softwareDepositsPath}>
+          <FileArchive size={16} aria-hidden="true"/>{say('View software deposits','查看软件汇交')}
+        </Link>
+      </div>
     </header>
     <SummaryMetrics/><DomainMap/>
     <div className="quick-links">{nav.slice(1).map(n=><Link key={n.path} to={n.path} className="panel quick-link"><n.icon size={18}/><span><strong>{say(n.en,n.zh)}</strong><small>{say(n.detailEn,n.detailZh)}</small></span><ArrowUpRight size={12}/></Link>)}</div>
@@ -70,7 +77,9 @@ function Collection({section}:{section:(typeof nav)[number]}) {
   }
   const shown=entries.filter(item=>matches(item,q)&&selectors.every(key=>!filters[key]||options(item,key).includes(filters[key])));
   return <>
-    <header className="intro"><div className="eyebrow"><section.icon size={15}/> CellFate Nexus</div><h1>{say(section.en,section.zh)}</h1><p>{say(section.detailEn,section.detailZh)}</p></header>
+    <header className="intro"><div className="eyebrow"><section.icon size={15}/> CellFate Nexus</div><h1>{say(section.en,section.zh)}</h1><p>{say(section.detailEn,section.detailZh)}</p>
+      {(section.type==='repository'||section.type==='evidence')&&<Link className="text-link deposit-catalog-link" to={softwareDepositsPath}>{say('View BioCode software records','查看 BioCode 软件记录')} <ArrowUpRight size={14}/></Link>}
+    </header>
     <div className="panel filter-bar">
       <label className="filter-search"><Search size={16}/><input value={q} onChange={e=>setQ(e.target.value)} placeholder={say('Filter resources','筛选资源')} aria-label={say('Filter resources','筛选资源')}/></label>
       {selectors.map(key=>{const [en,zh]=filterLabels[key as keyof typeof filterLabels];return <select key={key} value={filters[key]??''} aria-label={say(en,zh)} onChange={e=>setFilters(prev=>({...prev,[key]:e.target.value}))}><option value="">{say(en,zh)}</option>{[...new Set(entries.flatMap(item=>options(item,key)))].map(value=><option value={value} key={value}>{key==='domain'?info[value as keyof typeof info].title[lang]:value}</option>)}</select>;})}
@@ -116,6 +125,7 @@ function Detail({section}:{section:(typeof nav)[number]}) {
       {item.type==='publication'&&<div className="actions"><a className="primary-button" href={item.url} target="_blank" rel="noreferrer">{say('Open DOI','打开 DOI')}</a><button className="icon-text" onClick={()=>void copy(title+'. '+item.summary.en+'. '+item.journal+(item.year?' ('+item.year+')':'')+'. '+item.url)}>{say('Copy citation','复制引用')}</button></div>}
       {item.type==='repository'&&<div className="actions"><a className="primary-button" href={item.url} target="_blank" rel="noreferrer">GitHub</a>{item.docsUrl&&<a className="text-link" href={item.docsUrl} target="_blank" rel="noreferrer">README</a>}</div>}
       {item.type==='evidence'&&<button className="icon-text print-button" onClick={()=>window.print()}>{say('Print public summary','打印公开摘要')}</button>}
+      {item.id==='evidence.code-delivery'&&<div className="actions"><Link className="text-link" to={softwareDepositsPath}>{say('View BioCode software records','查看 BioCode 软件记录')} <ArrowUpRight size={14}/></Link></div>}
       <p className="source-note">{item.verifiedAt?say('Verified ','已核验 ')+item.verifiedAt.slice(0,10):say('Source: implementation brief · primary evidence pending','来源：实施说明 · 一手材料待核验')}{item.type==='publication'&&item.status==='verified'&&say(' · DOI metadata',' · DOI 元数据')}</p>
       <span className="source-note" role="status">{notice}</span>
       </section>
@@ -177,7 +187,7 @@ export default function App() {
     </header>
     <aside className={'sidebar'+(mobile?' mobile-open':'')}><nav aria-label={say('Main navigation','主导航')}><div className="eyebrow nav-label">{say('WORKSPACE','科研工作台')}</div>{nav.map(n=><NavLink key={n.path} to={n.path} end={n.path==='/'} aria-label={say(n.en,n.zh)} title={say(n.en,n.zh)}><n.icon size={18}/><span>{say(n.en,n.zh)}</span></NavLink>)}</nav><div className="sidebar-foot"><div className="tiny-dot"/><span>{say('Local research workspace','本地科研工作区')}</span></div></aside>
     <main id="main-content" tabIndex={-1}>{present&&fullError&&<p className="source-note">{say('Presentation layout active. Browser fullscreen unavailable.','汇报布局已启用，浏览器全屏不可用。')}</p>}
-      <Routes><Route path="/" element={<Overview/>}/><Route path="/visualization" element={<Suspense fallback={<p>{say('Loading visualization','加载可视化')}</p>}><Visualization/></Suspense>}/>{nav.filter(n=>'type' in n).map(n=><Route key={n.path} path={n.path}><Route index element={<Collection key={n.path} section={n}/>}/><Route path=":id" element={<Detail key={pathname} section={n}/>}/></Route>)}<Route path="*" element={<Missing/>}/></Routes>
+      <Routes><Route path="/" element={<Overview/>}/><Route path={softwareDepositsPath} element={<SoftwareDeposits/>}/><Route path="/visualization" element={<Suspense fallback={<p>{say('Loading visualization','加载可视化')}</p>}><Visualization/></Suspense>}/>{nav.filter(n=>'type' in n).map(n=><Route key={n.path} path={n.path}><Route index element={<Collection key={n.path} section={n}/>}/><Route path=":id" element={<Detail key={pathname} section={n}/>}/></Route>)}<Route path="*" element={<Missing/>}/></Routes>
     </main>
     {search&&<SearchDialog close={()=>setSearch(false)}/>}
   </div></Preferences.Provider>;
